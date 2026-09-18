@@ -5,6 +5,7 @@ export interface Product {
   category: string;
   categorySlug: string;
   images: string[];
+  imageAlt?: string;
   description: string;
   features: string[];
   specifications: Record<string, string>;
@@ -71,6 +72,14 @@ export interface ProductSection {
   title: string;
   categorySlug: string;
   viewMoreLink: string;
+}
+
+export interface LifestyleCollection {
+  id: string;
+  name: string;
+  href: string;
+  image: string;
+  description: string;
 }
 
 export interface PromoBanner {

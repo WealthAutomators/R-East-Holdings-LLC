@@ -61,13 +61,13 @@ export function ProductDetail({ product }: ProductDetailProps) {
 
       <Container className="py-8 md:py-12">
         <div className="grid gap-10 lg:grid-cols-2 lg:gap-16">
-          <ProductGallery images={product.images} name={product.name} />
+          <ProductGallery images={product.images} name={product.imageAlt ?? product.name} />
 
           <div className="flex flex-col">
             <p className="text-xs font-medium uppercase tracking-wider text-muted-foreground">
               {product.category}
             </p>
-            <h1 className="mt-2 text-2xl font-semibold tracking-tight md:text-3xl lg:text-4xl">
+            <h1 className="mt-2 font-serif text-3xl tracking-tight md:text-4xl lg:text-5xl">
               {product.name}
             </h1>
 

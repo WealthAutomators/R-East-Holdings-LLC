@@ -1,28 +1,32 @@
 import { HeroBanner } from "@/components/homepage/hero-banner";
-import { CategoryCarousel } from "@/components/homepage/category-carousel";
-import { DealsOfTheDay } from "@/components/homepage/deals-of-the-day";
-import { FeaturesRow } from "@/components/homepage/features-row";
+import { BrandIntro } from "@/components/homepage/brand-intro";
+import { CollectionsLiving } from "@/components/homepage/collections-living";
 import { FeaturedCollection } from "@/components/homepage/featured-collection";
-import { PromotionalBanner } from "@/components/homepage/promotional-banner";
-import { BestSellers } from "@/components/homepage/best-sellers";
-import { AboutSection } from "@/components/homepage/about-section";
+import { EastEdit } from "@/components/homepage/east-edit";
 import { NewArrivals } from "@/components/homepage/new-arrivals";
-import { CustomerReviews } from "@/components/homepage/customer-reviews";
+import { HomeGather } from "@/components/homepage/home-gather";
+import { OutdoorWeekend } from "@/components/homepage/outdoor-weekend";
+import { BestSellers } from "@/components/homepage/best-sellers";
+import { SeasonalEditorial } from "@/components/homepage/seasonal-editorial";
+import { PromotionalBanner } from "@/components/homepage/promotional-banner";
+import { BrandPhilosophy } from "@/components/homepage/brand-philosophy";
 import { Newsletter } from "@/components/homepage/newsletter";
 
 export default function HomePage() {
   return (
     <>
       <HeroBanner />
-      <CategoryCarousel />
-      <DealsOfTheDay />
-      <FeaturesRow />
+      <BrandIntro />
+      <CollectionsLiving />
       <FeaturedCollection />
-      <PromotionalBanner />
-      <BestSellers />
-      <AboutSection />
+      <EastEdit />
       <NewArrivals />
-      <CustomerReviews />
+      <HomeGather />
+      <OutdoorWeekend />
+      <BestSellers />
+      <SeasonalEditorial />
+      <PromotionalBanner />
+      <BrandPhilosophy />
       <Newsletter />
     </>
   );

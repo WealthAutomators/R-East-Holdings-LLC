@@ -1,8 +1,8 @@
-# AAM Partners LLC
+# R East Holdings LLC
 
-A production-quality, reusable ecommerce storefront template built with Next.js App Router, TypeScript, and Tailwind CSS.
+A contemporary lifestyle storefront for R East Holdings LLC — considered goods for everyday living, based in Doylestown, Pennsylvania.
 
-This is the master template for AAM Partners LLC — a general marketplace selling electronics, home essentials, beauty, toys, pet supplies, and more. Duplicate this repository and swap brand assets, colors, and data to launch new stores without rewriting components.
+Built on the existing Next.js ecommerce engine (App Router, TypeScript, Tailwind CSS) with a distinct Bucks County contemporary visual identity.
 
 ## Tech Stack
 
@@ -96,5 +96,6 @@ Use coupon code `SAVE10` on the cart page for a 10% discount.
 
 ## Brand Colors
 
-- **Primary:** Royal Purple `#7C3AED`
+- **Primary:** Forest / charcoal green `#3D4A3A`
+- **Accent:** Clay `#7A4A3C`
 - **Accent:** Amber `#F59E0B`
