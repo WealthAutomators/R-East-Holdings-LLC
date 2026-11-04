@@ -115,13 +115,13 @@ export function Navbar({ compact = false }: NavbarProps) {
               <Search className="h-[18px] w-[18px]" />
             </Button>
 
-            <Button variant="ghost" size="icon" asChild className="h-11 w-11">
+            <Button variant="ghost" size="icon" asChild className="hidden sm:inline-flex h-11 w-11">
               <Link href="/profile" aria-label="Account">
                 <User className="h-[18px] w-[18px]" />
               </Link>
             </Button>
 
-            <Button variant="ghost" size="icon" asChild className="relative h-11 w-11">
+            <Button variant="ghost" size="icon" asChild className="hidden sm:inline-flex relative h-11 w-11">
               <Link href="/wishlist" aria-label="Wishlist">
                 <Heart className="h-[18px] w-[18px]" />
                 {wishlist.length > 0 && (
@@ -192,6 +192,10 @@ export function Navbar({ compact = false }: NavbarProps) {
                     )}
                   </li>
                 ))}
+                <li data-mobile-extra className="mt-2 flex gap-2 border-t border-border pt-3 sm:hidden">
+                  <Link href="/wishlist" onClick={() => setMobileOpen(false)} className="flex-1 rounded-md border border-border px-3 py-2 text-center text-sm font-medium hover:bg-muted">Wishlist</Link>
+                  <Link href="/account" onClick={() => setMobileOpen(false)} className="flex-1 rounded-md border border-border px-3 py-2 text-center text-sm font-medium hover:bg-muted">Account</Link>
+                </li>
               </ul>
             </nav>
           </div>
