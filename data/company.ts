@@ -5,13 +5,6 @@ export const company = {
   description:
     "R East Holdings LLC is a curated destination for useful, beautiful products for modern living — home, table, outdoor weekends, and the quiet rituals of everyday life.",
   email: "reastholdingllc@gmail.com",
-  address: {
-    street: "2249 Turk Rd",
-    city: "Doylestown",
-    state: "PA",
-    zip: "18901",
-    country: "United States",
-  },
   social: {
     instagram: "https://instagram.com/reastholdings",
     facebook: "https://facebook.com/reastholdings",

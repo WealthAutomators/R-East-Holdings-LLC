@@ -30,7 +30,7 @@ export default function AboutPage() {
               furnish a house outside the city: with patience, and with an eye for what will actually be used.
             </p>
             <p className="mt-4">
-              Based at {company.address.street} in {company.address.city}, {company.address.state}, we look
+              We look
               for materials that age honestly, design that recedes until you need it, and pieces that belong
               in kitchens, guest rooms, porches, and the bag by the door.
             </p>
@@ -42,7 +42,7 @@ export default function AboutPage() {
             { title: "Thoughtful selection", desc: "Fewer objects, chosen for daily use rather than novelty." },
             { title: "Modern comfort", desc: "Soft where it should be. Structured where it must be." },
             { title: "Quality you can feel", desc: "Weight, glaze, seam, and weave — details that last." },
-            { title: "A person on the email", desc: "30-day returns and weekday support from Doylestown." },
+            { title: "A person on the email", desc: "30-day returns and weekday support." },
           ].map(({ title, desc }) => (
             <div key={title} className="border border-border bg-card p-6">
               <h3 className="font-serif text-xl">{title}</h3>

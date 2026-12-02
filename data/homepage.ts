@@ -1,7 +1,7 @@
 import { Feature, HeroSlide, LifestyleCollection, PromoBanner } from "@/types";
 
 export const utilityBarMessage =
-  "Complimentary shipping on orders over $75 · Thoughtfully packed from Doylestown, Pennsylvania";
+  "Complimentary shipping on orders over $75 · Thoughtfully packed";
 
 export const heroSlides: HeroSlide[] = [
   {
@@ -92,7 +92,7 @@ export const features: Feature[] = [
     id: "4",
     icon: "headphones",
     title: "A Real Person",
-    description: "Write us any weekday. We answer from Doylestown, not a script.",
+    description: "Write us any weekday. A real person answers, not a script.",
   },
   {
     id: "5",
@@ -144,7 +144,7 @@ export const eastEdit = {
   eyebrow: "The East Edit",
   title: "Chosen for use, not display.",
   description:
-    "A small selection around utility, comfort, and the kind of quality you notice in the hand. These are the pieces we would keep in a Doylestown house.",
+    "A small selection around utility, comfort, and the kind of quality you notice in the hand. These are the pieces we would keep in our own house.",
   image: "/editorial/east-edit.jpg",
   imageAlt: "Bright living room with wood beams, arched windows, and a quiet seating arrangement",
   ctaText: "Shop the Edit",
@@ -224,7 +224,7 @@ export const promotionalBanner: PromoBanner = {
 export const aboutSection = {
   title: "Built around the house, not the catalog.",
   description:
-    "R East Holdings LLC began as a way to gather well-made things in one place — for kitchens, guest rooms, porches, and the bag by the door. We are based in Doylestown, and we still choose every piece as if it were going into a house we know.",
+    "R East Holdings LLC began as a way to gather well-made things in one place — for kitchens, guest rooms, porches, and the bag by the door. We still choose every piece as if it were going into a house we know.",
   checklist: [
     "Selected for daily use, not novelty",
     "Materials that age honestly",
