@@ -6,7 +6,7 @@ export const testimonials: Testimonial[] = [
     name: "Claire M.",
     rating: 5,
     text: "Simple, well designed, and it just works. The Steep Ceramic Teapot gets used every morning, and I still appreciate the drip-free spout every time.",
-    location: "Doylestown, PA",
+    location: "Austin, TX",
   },
   {
     id: "2",
@@ -69,6 +69,6 @@ export const testimonials: Testimonial[] = [
     name: "Ben W.",
     rating: 5,
     text: "Five stars for the Leather Messenger Bag. Great build quality, and features like the flap closure work exactly as promised.",
-    location: "Doylestown, PA",
+    location: "Denver, CO",
   },
 ];
